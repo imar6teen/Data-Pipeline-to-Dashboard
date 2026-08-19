@@ -11,6 +11,8 @@ dependencies = [
     "matplotlib>=3.11.1",
     "numpy>=2.4.6",
     "pandas>=3.0.5",
+    "pyarrow>=25.0.1",
+    "tqdm>=4.70.0",
 ]
 
 [project.scripts]
