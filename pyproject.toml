@@ -8,6 +8,10 @@ authors = [
 ]
 requires-python = ">=3.11"
 dependencies = [
+    "dotenv>=0.9.9",
+    "functions-framework==3.*",
+    "google-cloud>=0.34.0",
+    "google-cloud-storage>=3.13.1",
     "matplotlib>=3.11.1",
     "numpy>=2.4.6",
     "pandas>=3.0.5",
