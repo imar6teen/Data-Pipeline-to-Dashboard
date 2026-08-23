@@ -25,8 +25,6 @@ def create_folder(folder_name):
     print(f"Folder {folder_name} created in {BUCKET_NAME}")
 
 def upload_files(folder_name, file_name):
-    if not file_name.endswith(".parquet"):
-        return
 
     blob = bucket.blob("raw/" + folder_name + "/" + file_name)
     blob.upload_from_filename(os.path.join("./data", folder_name, file_name))
