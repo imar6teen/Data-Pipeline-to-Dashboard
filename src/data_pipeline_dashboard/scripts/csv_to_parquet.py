@@ -35,7 +35,7 @@ def main():
 
         tables.append({
             "name" : splitted,
-            "path" : os.path.join(folder_batch_name, parquet_name)
+            "path" : rf"{folder_batch_name}/{parquet_name}",
         })
             
         print(f"Processing {csv_file}")
