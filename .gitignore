@@ -11,6 +11,7 @@ wheels/
 
 data/*.csv
 data/*/*.parquet
+data/transform-example
 
 .env
 
