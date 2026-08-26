@@ -1,6 +1,6 @@
 # Data Pipeline Dashboard
 
-An event-driven data pipeline that ingests the [Olist Brazilian E-commerce dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), stages it in Google Cloud Storage, and transforms it into a dimensional warehouse model (fact constellation) ready for dashboard consumption using Cloud Run Function and PubSub.
+An event-driven data pipeline that ingests the [Olist Brazilian E-commerce dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), stages it in Google Cloud Storage, and transforms it into a dimensional warehouse model (fact constellation) ready for [dashboard consumption using Cloud Run Function and PubSub](https://datastudio.google.com/reporting/cfdfc13d-d955-4581-b27e-81bebc4e7529).
 
 ![Architecture](architecture.png)
 
